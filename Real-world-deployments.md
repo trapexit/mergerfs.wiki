@@ -2,11 +2,16 @@
 
 * Core i7 3770s
 * 16GB RAM
-* 4 Port ASMedia Technology 106x ESATA PCIE 4x card
-* 3x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
+  * Original storage setup:
+    * 4 Port ASMedia Technology 106x eSATA PCIE 4x card
+    * 3x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
+  * Current storage setup:
+    * LSI SAS 9201-16e
+    * 2x 8-bay generic enclosures (connections via SAS to SATA breakout cables)
 * 10x 8TB Seagate Archival drives (ST8000AS0002)
 * 2x 8TB Seagate NAS drives (ST8000VN0022)
-* 1x 5TB 11mm 2.5" drives (ST5000LM000)
-* LVM2 on all drives. Identity logical volumes (logical = physical).
+* 2x 5TB 15mm 2.5" drives (ST5000LM000)
 * All formatted with XFS
 * Mounted under a single mergerfs mount
+
+notes: The eSATA enclosure setup was easier to manage physically as the enclosures are smaller but the LSI SAS HBA & generic enclosure setup is more reliable, more performant, and actually cost less.
