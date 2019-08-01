@@ -7,7 +7,8 @@
     * 3x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
   * Current storage setup:
     * LSI SAS 9201-16e
-    * 2x 8-bay generic enclosures (connections via SAS to SATA breakout cables)
+    * 2x [8-bay generic enclosure](https://www.ebay.com/itm/233302167497) (very similar to 8-bay Sans Digital enclosures)
+    * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
 * 10x 8TB Seagate Archival drives (ST8000AS0002)
 * 2x 8TB Seagate NAS drives (ST8000VN0022)
 * 2x 5TB 15mm 2.5" drives (ST5000LM000)
