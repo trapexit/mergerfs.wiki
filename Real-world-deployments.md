@@ -18,3 +18,38 @@
 * Mounted under a single mergerfs mount
 
 NOTES: The eSATA enclosure setup was easier to manage physically as the enclosures are smaller but the LSI SAS HBA & generic enclosure setup is more reliable, more performant, and actually cost less. Port multipliers tend to behave poorly with different brand controllers (if they work at all). They can perform poorly if a drive is bad leading to the other drives acting as if they have issues leading to a fully hard reset of the computer and enclosure to 'fix'. Port multiplier enclosures, over USB, tend not to support hot swapping and the drives will all be reset if a drive is swapped.
+
+-------
+# (´･ω･`)
+
+* 2x Intel(R) Xeon(R) CPU X5690  @ 3.47GHz
+* 64G RAM
+* Chassis: 847E16-R1K28LPB
+  * 36 bays + 2 sytem bays
+  * SAS2008
+  * X8DTH
+* Drives
+  * 18x 8TB Data
+    * luks
+    * btrfs: `mount -ospace_cache=v2,noatime,rw`
+  * 6x 8TB Parity
+    * luks
+    * ext4: `mkfs.ext4 -J size=4 -m 0 -i 67108864 -L <LABEL> <DEVICE>`
+* Software
+    * `mergerfs` all data disks to a single root
+    * `snapraid` all drives and 6 parity
+    * `snapraid-btrfs` btrfs snapshots+snapraid
+* Misc
+    * 1.2GB/s max with 2x SAS2 connections
+    * ~56-65 hours for full sync
+        * 1-4 hours on "small" changes
+    * a fuckton of reads against the hdds if you change too much
+
+Note: Buy good chassis with even better backplanes. The backplane 847E16-R1K28LPB uses, can cascade 24 drives and allow access over a single SAS2 connection.
+You can interconnect the front- and backplane and it will cascade 36 drives over a single SAS2 connection. But most HBAs have 2 connections, so you can do 1.2GB/s.
+The backplanes actually have SAS3, but the cards are.... well... expensive. But if you got one, ayyy 2x 12Gbit connection to the backplane. Or maybe 4x 12Gbit if you are up to it.
+
+Tweak your snapraid autosave to ~4-6TB, otherwise it will take a long ass time.
+
+Oh, yeah. If you got all the drives and the right connection to your backpanel get ready for cpu rape.
+![rape](https://i.imgur.com/ClJAbmF.png "the rape")
