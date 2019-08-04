@@ -4,7 +4,8 @@
 * 16GB RAM
   * Original storage setup:
     * 4 Port ASMedia Technology 106x eSATA PCIE 4x card
-    * 3x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
+    * 4x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
+    * Also bought a Sans Digital TR8M6G but it was incompatible with the ASMedia based SATA card I had.
   * Current storage setup:
     * LSI SAS 9201-16e
     * 2x [8-bay generic enclosure](https://www.ebay.com/itm/233302167497) (very similar to 8-bay Sans Digital enclosures)
