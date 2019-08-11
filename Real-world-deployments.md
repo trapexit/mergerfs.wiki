@@ -16,6 +16,9 @@
 * All formatted with XFS
   * `mkfs.xfs -L 8.0TB-00 -m reflink=1 <device>`
 * Mounted under a single mergerfs mount
+* OS: Ubuntu 18.04 
+* Kernel: 5.2.5-050205-generic
+* mergerfs options: `threads=16,allow_other,cache.files=off,use_ino,dropcacheonclose=true,link_cow=true,category.create=mfs`
 
 NOTES: The eSATA enclosure setup was easier to manage physically as the enclosures are smaller but the LSI SAS HBA & generic enclosure setup is more reliable, more performant, and actually cost less. Port multipliers tend to behave poorly with different brand controllers (if they work at all). They can perform poorly if a drive is bad leading to the other drives acting as if they have issues leading to a fully hard reset of the computer and enclosure to 'fix'. Port multiplier enclosures, over USB, tend not to support hot swapping and the drives will all be reset if a drive is swapped.
 
