@@ -10,9 +10,10 @@
     * LSI SAS 9201-16e
     * 2x [8-bay generic enclosure](https://www.ebay.com/itm/233302167497) (very similar to 8-bay Sans Digital enclosures)
     * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
+    * Syba 4 Bay 2.5" hard drive mount for 5.25" drive bays (SY-MRA25038)
 * 10x 8TB Seagate Archival drives (ST8000AS0002)
 * 2x 8TB Seagate NAS drives (ST8000VN0022)
-* 2x 5TB 15mm 2.5" drives (ST5000LM000)
+* 3x 5TB 15mm 2.5" Seagate drives (ST5000LM000)
 * All formatted with XFS
   * `mkfs.xfs -L 8.0TB-00 -m reflink=1 <device>`
 * Mounted under a single mergerfs mount
