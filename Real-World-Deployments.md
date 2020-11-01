@@ -33,14 +33,14 @@ NOTES: The eSATA enclosure setup was easier to manage physically as the enclosur
   * SAS2008
   * X8DTH
 * Drives
-  * 18x 8TB Data
+  * 26x 8TB Data
     * luks
     * btrfs: `mount -ospace_cache=v2,noatime,rw`
   * 6x 8TB Parity
     * luks
     * ext4: `mkfs.ext4 -J size=4 -m 0 -i 67108864 -L <LABEL> <DEVICE>`
 * Software
-    * `mergerfs` all data disks to a single root
+    * `mergerfs` all data disks to a single root: `-o defaults,allow_other,category.create=msplfs,minfreespace=100G,use_ino,dropcacheonclose=true,ignorepponrename=true,moveonenospc=mspmfs`
     * `snapraid` all drives and 6 parity
     * `snapraid-btrfs` btrfs snapshots+snapraid
 * Misc
