@@ -55,5 +55,5 @@ The backplanes actually have SAS3, but the cards are.... well... expensive. But 
 
 Tweak your snapraid autosave to ~4-6TB, otherwise it will take a long ass time.
 
-Oh, yeah. If you got all the drives and the right connection to your backpanel get ready for cpu rape.
+Oh, yeah. If you got all the drives and the right connection to your backpanel get ready for cpu carnage.
 ![rape](https://i.imgur.com/ClJAbmF.png "the rape")
