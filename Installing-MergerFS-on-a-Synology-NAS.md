@@ -1,6 +1,6 @@
 Originally from [Reddit](https://www.reddit.com/r/synology/comments/etz32q/instructions_on_how_to_install_mergerfs_on_a/). Copied and edited with permission.
 
-A different version to overcome some problems with the method below, can her [found here](https://daniellemarco.nl/wp/2022/01/01/adding-mergerfs-to-your-synology/)
+A different version to overcome some problems with the method below, can be [found here](https://daniellemarco.nl/wp/2022/01/01/adding-mergerfs-to-your-synology/)
 
 Install Entware
 
