@@ -1,3 +1,4 @@
+* [Limiting Drive Spinup](https://github.com/trapexit/mergerfs/wiki/Limit-Drive-Spinup)
 * [Real world / Production deployments](https://github.com/trapexit/mergerfs/wiki/Real-world-deployments)
 * [Installing MergerFS on a Synology NAS](https://github.com/trapexit/mergerfs/wiki/Installing-MergerFS-on-a-Synology-NAS)
 * [Another way installing MergerFS on Synology and overcoming problems](https://daniellemarco.nl/wp/2022/01/01/adding-mergerfs-to-your-synology/)
