@@ -4,3 +4,4 @@
 * [Another way installing MergerFS on Synology and overcoming problems](https://daniellemarco.nl/wp/2022/01/01/adding-mergerfs-to-your-synology/)
 * [Tutorials, Articles, Videos, Podcasts](https://github.com/trapexit/mergerfs/wiki/Tutorials,-Articles,-Videos,-Podcasts)
 * [Kernel Issues & Bugs](https://github.com/trapexit/mergerfs/wiki/Kernel-Issues-&-Bugs)
+* [systemd](https://github.com/trapexit/mergerfs/wiki/systemd)
