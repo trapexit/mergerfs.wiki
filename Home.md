@@ -5,3 +5,4 @@
 * [Tutorials, Articles, Videos, Podcasts](https://github.com/trapexit/mergerfs/wiki/Tutorials,-Articles,-Videos,-Podcasts)
 * [Kernel Issues & Bugs](https://github.com/trapexit/mergerfs/wiki/Kernel-Issues-&-Bugs)
 * [systemd](https://github.com/trapexit/mergerfs/wiki/systemd)
+* [fstab](https://github.com/trapexit/backup-and-recovery-howtos/blob/master/docs/setup_(fstab).md)
