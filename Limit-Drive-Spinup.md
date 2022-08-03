@@ -23,3 +23,5 @@ Yes, but whether it works for you depends on your tolerance for the complexity.
   b) When downloaded move the files to the primary storage pool.
   c) When setting up software like Plex, Jellyfin, etc. point to the underlying filesystems. Not mergerfs.
 2) Add a bunch of bcache, lvmcache, or similar block level cache to your setup. After a bit of use, assuming sufficient storage space, you can limit the likelihood of the underlying spinning disks from needing to be hit.
+
+Remember too that while it may be a tradeoff you're willing to live with there is decent evidence that spinning down drives puts increased wear on them and can lead to their death earlier than otherwise.
