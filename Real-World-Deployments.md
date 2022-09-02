@@ -6,29 +6,29 @@
 * Intel Core i7-4790S
 * 32GB DDR3 RAM
 * LSI SAS 9201-16e
- * 8 SATA connections to the CS380B backplane
- * 8 SATA connections to a generic 8-bay enclosure (similar to a Sans Digital 8-bay enclosure)
- * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
+  * 8 SATA connections to the CS380B backplane
+  * 8 SATA connections to a generic 8-bay enclosure (similar to a Sans Digital 8-bay enclosure)
+  * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
 * Marvell 88SE9230 PCIe SATA 6Gb/s Controller on motherboard
- * 4 SATA connections to a StarTech SATSASBP425
+  * 4 SATA connections to a StarTech SATSASBP425
 * ASMedia ASM1062 SATA Controller on motherboard
- * 4 SATA connections to a second StarTech SATSASBP425
+  * 4 SATA connections to a second StarTech SATSASBP425
 * NVidia Quadro P2000 (for hardware transcoding in Plex)
 * Mix of 3.5" HDD: 8TB - 14TB
 * Mix of 2.5" HDD: 2TB - 5TB
 * Mix of 2.5" SSD: primary boot drive, backup boot drive, application specific caches
 * Intel 2TB enterprise NVME: used for container service config and general scratch space (Plex transcode, etc.)
- * Connected using 2.5" U.2 to PCIE adapters and a IcyDock MB931U-1VB
+  * Connected using 2.5" U.2 to PCIE adapters and a IcyDock MB931U-1VB
 * All drives formatted with EXT4 to make recovery easier in case of failure
 * HDDs all merged together in a single mergerfs mount
- * splice_read,threads=16,allow_other,cache.readdir=true,cache.files=auto-full,fsname=media,use_ino,dropcacheonclose=true,link_cow=true,category.create=mfs,cache.entry=120,cache.attr=120
+  * splice_read,threads=16,allow_other,cache.readdir=true,cache.files=auto-full,fsname=media,use_ino,dropcacheonclose=true,link_cow=true,category.create=mfs,cache.entry=120,cache.attr=120
 * SSDs/NVMes used for bespoke purposes
 * Filesystem labels are set to the serial number of the drive for easy identification
 * Drives mounted to:
- * /mnt/hdd/SIZE-LABEL
- * /mnt/sdd/SIZE-LABEL
- * /mnt/nvme/SIZE-LABEL
- * ex: /mnt/hdd/8TB-ABCDEF
+  * /mnt/hdd/SIZE-LABEL
+  * /mnt/sdd/SIZE-LABEL
+  * /mnt/nvme/SIZE-LABEL
+  * ex: /mnt/hdd/8TB-ABCDEF
 
 ## Old setup
 
