@@ -1,27 +1,45 @@
 # trapexit's (mergerfs' author)
 
+## Current setup
+
+* SilverStone Technology CS380B-X V2.0 case
+* Intel Core i7-4790S
+* 32GB DDR3 RAM
+* LSI SAS 9201-16e
+ * 8 SATA connections to the CS380B backplane
+ * 8 SATA connections to a generic 8-bay enclosure (similar to a Sans Digital 8-bay enclosure)
+ * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
+* Marvell 88SE9230 PCIe SATA 6Gb/s Controller on motherboard
+ * 4 SATA connections to a StarTech SATSASBP425
+* ASMedia ASM1062 SATA Controller on motherboard
+ * 4 SATA connections to a second StarTech SATSASBP425
+* NVidia Quadro P2000 (for hardware transcoding in Plex)
+* Mix of 3.5" HDD: 8TB - 14TB
+* Mix of 2.5" HDD: 2TB - 5TB
+* Mix of 2.5" SSD: primary boot drive, backup boot drive, application specific caches
+* Intel 2TB enterprise NVME: used for container service config and general scratch space (Plex transcode, etc.)
+ * Connected using 2.5" U.2 to PCIE adapters and a IcyDock MB931U-1VB
+* All drives formatted with EXT4 to make recovery easier in case of failure
+* HDDs all merged together in a single mergerfs mount
+ * splice_read,threads=16,allow_other,cache.readdir=true,cache.files=auto-full,fsname=media,use_ino,dropcacheonclose=true,link_cow=true,category.create=mfs,cache.entry=120,cache.attr=120
+* SSDs/NVMes used for bespoke purposes
+* Filesystem labels are set to the serial number of the drive for easy identification
+* Drives mounted to:
+ * /mnt/hdd/SIZE-LABEL
+ * /mnt/sdd/SIZE-LABEL
+ * /mnt/nvme/SIZE-LABEL
+ * ex: /mnt/hdd/8TB-ABCDEF
+
+## Old setup
+
 * Core i7 3770s
 * 16GB RAM
-* Original storage setup:
-    * 4 Port ASMedia Technology 106x eSATA PCIE 4x card
-    * 4x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
-    * Also bought a Sans Digital TR8M6G but it was incompatible with the ASMedia based SATA card I had.
-* Current storage setup:
-    * LSI SAS 9201-16e
-    * 2x [8-bay generic enclosure](https://www.ebay.com/itm/233302167497) (very similar to 8-bay Sans Digital enclosures)
-    * Connections via SAS to SATA breakout cables fished through the back. Not elegant but cost effective. SAS SCSI cutout boards are difficult to find and would add $50 to $100 to the cost.
-    * [Syba 4 Bay 2.5" hard drive mount](https://www.amazon.com/gp/product/B012IBOC3O) for 5.25" drive bays (SY-MRA25038)
-* 10x 8TB Seagate Archival drives (ST8000AS0002)
-* 2x 8TB Seagate NAS drives (ST8000VN0022)
-* 3x 5TB 15mm 2.5" Seagate drives (ST5000LM000)
-* All formatted with XFS
-  * `mkfs.xfs -L 8.0TB-00 -m reflink=1 <device>`
-* Mounted under a single mergerfs mount
-* OS: Ubuntu 18.04 
-* Kernel: 5.2.5-050205-generic
-* mergerfs options: `splice_read,threads=16,allow_other,cache.readdir=true,cache.files=off,fsname=media,use_ino,dropcacheonclose=true,link_cow=true,category.create=mfs,cache.entry=120,cache.attr=120`
+* 4 Port ASMedia Technology 106x eSATA PCIE 4x card
+* 4x [ICYCube MB561U3S-4SB R1 Quad Bay enclosure](https://www.icydock.com/goods.php?id=219)
+
 
 NOTES: The eSATA enclosure setup was easier to manage physically as the enclosures are smaller but the LSI SAS HBA & generic enclosure setup is more reliable, more performant, and actually cost less. Port multipliers tend to behave poorly with different brand controllers (if they work at all). They can perform poorly if a drive is bad leading to the other drives acting as if they have issues leading to a fully hard reset of the computer and enclosure to 'fix'. Port multiplier enclosures, over USB, tend not to support hot swapping and the drives will all be reset if a drive is swapped.
+
 
 -------
 # (´･ω･`)
