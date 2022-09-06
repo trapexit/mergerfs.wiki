@@ -40,6 +40,9 @@
   * /mnt/sdd/SIZE-LABEL
   * /mnt/nvme/SIZE-LABEL
   * ex: /mnt/hdd/8TB-ABCDEF
+* Total drives in main mergerfs pool: 15
+* Total storage combined in main mergerfs pool: 138T+
+* RAM usage by mergerfs under load: 512MB - 1GB of resident memory
 
 ## Old setup
 
