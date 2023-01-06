@@ -21,8 +21,6 @@
   * Connected using 2.5" U.2 to PCIE adapters and a IcyDock MB931U-1VB
 * All drives formatted with EXT4 to make recovery easier in case of failure
 * HDDs all merged together in a single mergerfs mount
-  * splice_read
-  * threads=16
   * allow_other
   * cache.readdir=true
   * cache.files=auto-full
@@ -30,9 +28,10 @@
   * use_ino
   * dropcacheonclose=true
   * link_cow=true
-  * category.create=mfs
+  * category.create=pfrd
   * cache.entry=120
   * cache.attr=120
+  * cache.statfs=10
 * SSDs/NVMes used for bespoke purposes
 * Filesystem labels are set to the serial number of the drive for easy identification
 * Drives mounted to:
