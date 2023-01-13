@@ -1,3 +1,4 @@
+* [Testimonials](https://github.com/trapexit/mergerfs/wiki/Testimonials)
 * [Limiting Drive Spinup](https://github.com/trapexit/mergerfs/wiki/Limit-Drive-Spinup)
 * [Real world / Production deployments](https://github.com/trapexit/mergerfs/wiki/Real-world-deployments)
 * [Installing MergerFS on a Synology NAS](https://github.com/trapexit/mergerfs/wiki/Installing-MergerFS-on-a-Synology-NAS)
