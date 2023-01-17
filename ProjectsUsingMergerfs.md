@@ -1,3 +1,12 @@
 * [Lakka.tv](https://lakka.tv/): A turnkey software emulation Linux distribution. Used to pool user and local storage. Also includes my other project [Opera](https://retroarch.com/). A 3DO emulator.
 * [OpenMediaVault](https://www.openmediavault.org): A network attached storage (NAS) solution based on Debian Linux. They provide plugins to manage mergerfs.
 * [CasaOS](https://casaos.io): "A simple, easy to use, elegant open source home cloud system." Has added initial integration with mergerfs to create pools from existing filesystems.
+* mergerfs can be found in the [repositories](https://pkgs.org/download/mergerfs) of many Linux (and maybe FreeBSD) distributions:
+  * [Debian](https://packages.debian.org/bullseye/mergerfs)
+  * [Ubuntu](https://launchpad.net/ubuntu/+source/mergerfs)
+  * [Fedora](https://rpmsphere.github.io/)
+  * [T2](https://t2sde.org/packages/mergerfs)
+  * [Alpine](https://pkgs.alpinelinux.org/packages?name=mergerfs&branch=edge&repo=&arch=&maintainer=)
+  * [Gentoo](https://packages.gentoo.org/packages/sys-fs/mergerfs)
+  * [Arch (AUR)](https://aur.archlinux.org/packages/mergerfs)
+  * [Void](https://voidlinux.org/packages/?arch=x86_64&q=mergerfs)
