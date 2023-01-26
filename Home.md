@@ -1,5 +1,5 @@
 * [Tutorials, Articles, Videos, Podcasts](https://github.com/trapexit/mergerfs/wiki/Tutorials,-Articles,-Videos,-Podcasts)
-* [Projects using mergerfs](https://github.com/trapexit/mergerfs/wiki/ProjectsUsingMergerfs)
+* [Projects using mergerfs](https://github.com/trapexit/mergerfs/wiki/Projects-Using-Mergerfs)
 * [Testimonials](https://github.com/trapexit/mergerfs/wiki/Testimonials)
 * [Real world / Production deployments](https://github.com/trapexit/mergerfs/wiki/Real-world-deployments)
 * [Limiting Drive Spinup](https://github.com/trapexit/mergerfs/wiki/Limit-Drive-Spinup)
