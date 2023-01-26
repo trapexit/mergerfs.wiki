@@ -63,4 +63,5 @@
 
 * [Reddit](https://www.reddit.com/search/?q=mergerfs&sort=new)
 * [Twitter](https://twitter.com/search?q=mergerfs&src=spelling_expansion_revert_click&f=live)
+* [YouTube](https://www.youtube.com/results?search_query=mergerfs&sp=CAI%253D)
 
