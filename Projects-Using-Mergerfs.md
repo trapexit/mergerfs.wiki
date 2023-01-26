@@ -13,7 +13,10 @@
 * [cloudboxes.io](https://cloudboxes.io/wiki/how-to/apps/set-up-mergerfs-using-ssh)
 
 # Distributions including mergerfs
-mergerfs can be found in the [repositories](https://pkgs.org/download/mergerfs) of [many Linux](https://repology.org/project/mergerfs/versions) (and maybe FreeBSD) distributions:
+mergerfs can be found in the [repositories](https://pkgs.org/download/mergerfs) of [many Linux](https://repology.org/project/mergerfs/versions) (and maybe FreeBSD) distributions. 
+
+Note: Any non-rolling release based distro is likely to have out-of-date versions.
+
 * [Debian](https://packages.debian.org/bullseye/mergerfs)
 * [Ubuntu](https://launchpad.net/ubuntu/+source/mergerfs)
 * [Fedora](https://rpmsphere.github.io/)
