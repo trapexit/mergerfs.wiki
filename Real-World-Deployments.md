@@ -17,7 +17,7 @@
 * Mix of 3.5" HDD: 8TB - 14TB
 * Mix of 2.5" HDD: 2TB - 5TB
 * Mix of 2.5" SSD: primary boot drive, backup boot drive, application specific caches
-* Intel 2TB enterprise NVME: used for container service config and general scratch space (Plex transcode, etc.)
+* Intel 2TB P4510 NVME: used for container service config and general scratch space (Plex transcode, etc.)
   * Connected using 2.5" U.2 to PCIE adapters and a IcyDock MB931U-1VB
 * All drives formatted with EXT4 to make recovery easier in case of failure
 * HDDs all merged together in a single mergerfs mount
