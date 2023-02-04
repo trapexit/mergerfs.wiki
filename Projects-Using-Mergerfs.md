@@ -8,7 +8,7 @@
 
 * [snapraid](https://www.snapraid.it/)
 * [rclone](https://rclone.org/)
-  * rclone's union feature is based on mergerfs policies
+  * rclone's [union](https://rclone.org/union/) feature is based on mergerfs policies
 * For a time there were a number of Chia miners recommending mergerfs
 * [cloudboxes.io](https://cloudboxes.io/wiki/how-to/apps/set-up-mergerfs-using-ssh)
 
