@@ -4,7 +4,7 @@
 * [Real world / Production deployments](https://github.com/trapexit/mergerfs/wiki/Real-world-deployments)
 * [Limiting Drive Spinup](https://github.com/trapexit/mergerfs/wiki/Limit-Drive-Spinup)
 * [Installing MergerFS on a Synology NAS](https://github.com/trapexit/mergerfs/wiki/Installing-MergerFS-on-a-Synology-NAS)
-* [Another way installing MergerFS on Synology and overcoming problems](https://daniellemarco.nl/2022/01/01/adding-mergerfs-to-your-synology/)
+* [Another way installing MergerFS on Synology and overcoming problems](https://mjanssen.nl/2022/01/01/adding-mergerfs-to-your-synology/)
 * [Kernel Issues & Bugs](https://github.com/trapexit/mergerfs/wiki/Kernel-Issues-&-Bugs)
 * [systemd](https://github.com/trapexit/mergerfs/wiki/systemd)
 * [fstab](https://github.com/trapexit/backup-and-recovery-howtos/blob/master/docs/setup_(fstab).md)
