@@ -24,7 +24,9 @@ https://lkml.org/lkml/2016/5/11/59
 
 ## Heavy load and memory pressure leads to kernel panic
 
-https://lkml.org/lkml/2016/9/14/527
+* https://lkml.org/lkml/2016/9/14/527
+* https://lkml.org/lkml/2016/10/4/1
+* https://www.theregister.com/2016/10/05/linus_torvalds_admits_buggy_crap_made_it_into_linux_48/
 
 A work around appears to be turning off splice. Don't add the splice_* arguments or add no_splice_write,no_splice_move,no_splice_read. This, however, is not guaranteed to work.
 
