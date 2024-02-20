@@ -1,4 +1,4 @@
-There have been a number of kernel issues / bugs over the years. Listing them in the main doc takes up too much space so have been moved here.
+There have been a number of kernel issues / bugs over the years which mergerfs has run into. Here is a list of them for reference and posterity.
 
 ## NFS and EIO errors
 
