@@ -16,6 +16,8 @@ So the kernel was doing two invalid things. Requesting the parent of the root an
 
 The proposed change is for FUSE to revert the marking of root node bad if the generation is non-zero and warn about it. It will mark the node bad but not unhash/forget/remove it.
 
+mergerfs in v2.40.1 ensures that generation for root is always 0 on lookup which should work across any kernel version.
+
 
 ## Truncated files
 
