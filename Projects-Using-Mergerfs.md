@@ -11,6 +11,7 @@
 * [rclone](https://rclone.org/)
   * rclone's [union](https://rclone.org/union/) feature is based on mergerfs policies
 * [ZFS](https://openzfs.org/): Common to use ZFS w/ mergerfs
+* [UnRAID](https://unraid.net): While UnRAID has its own union filesystem it isn't uncommon to see UnRAID users leverage mergerfs given the differences in the technologies.
 * For a time there were a number of Chia miners recommending mergerfs
 * [cloudboxes.io](https://cloudboxes.io/wiki/how-to/apps/set-up-mergerfs-using-ssh)
 
