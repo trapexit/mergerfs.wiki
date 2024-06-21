@@ -2,6 +2,7 @@
 * [Lakka.tv](https://lakka.tv/): A turnkey software emulation Linux distribution. Used to pool user and local storage. Also includes my other project [Opera](https://retroarch.com/). A 3DO emulator.
 * [OpenMediaVault](https://www.openmediavault.org): A network attached storage (NAS) solution based on Debian Linux. They provide plugins to manage mergerfs.
 * [CasaOS](https://casaos.io): "A simple, easy to use, elegant open source home cloud system." Has added initial integration with mergerfs to create pools from existing filesystems.
+* [ZimaOS](https://github.com/IceWhaleTech/zimaos-rauc): A more commercially focused NAS OS by the authors of CasaOS at [Ice Whale](https://www.zimaboard.com/).
 
 
 # Software and services commonly used with mergerfs
@@ -9,6 +10,7 @@
 * [snapraid](https://www.snapraid.it/)
 * [rclone](https://rclone.org/)
   * rclone's [union](https://rclone.org/union/) feature is based on mergerfs policies
+* [ZFS](https://openzfs.org/): Common to use ZFS w/ mergerfs
 * For a time there were a number of Chia miners recommending mergerfs
 * [cloudboxes.io](https://cloudboxes.io/wiki/how-to/apps/set-up-mergerfs-using-ssh)
 
