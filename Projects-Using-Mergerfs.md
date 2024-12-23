@@ -3,6 +3,7 @@
 * [OpenMediaVault](https://www.openmediavault.org): A network attached storage (NAS) solution based on Debian Linux. They provide plugins to manage mergerfs.
 * [CasaOS](https://casaos.io): "A simple, easy to use, elegant open source home cloud system." Has added initial integration with mergerfs to create pools from existing filesystems.
 * [ZimaOS](https://github.com/IceWhaleTech/zimaos-rauc): A more commercially focused NAS OS by the authors of CasaOS at [Ice Whale](https://www.zimaboard.com/).
+* [Cosmos Cloud](https://cosmos-cloud.io): Cosmos "take the chore out of selfhosting, with automated maintenance and fully secured setup out of the box. It even integrates to your existing setup."
 
 
 # Software and services commonly used with mergerfs
